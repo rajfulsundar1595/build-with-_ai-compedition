@@ -1,0 +1,36 @@
+# Project TODO
+
+- [x] Define the privacy-aware data model for citizen requests, aggregates, project recommendations, and decision history.
+- [x] Implement typed backend procedures for public request submission, reference lookup, reviewer intake, planner analytics, and priority analysis.
+- [x] Apply and verify the schema migration for citizen requests, recommendations, and decision history.
+- [x] Confirm the typed submission, tracking, reviewer queue, safe-signal analytics, and priority APIs compile and operate as intended through router-level test coverage.
+- [x] Expose protected translation, summary, extracted needs, classification, confidence, and sensitivity rationale only in the administrator reviewer queue.
+- [x] Build a low-bandwidth, accessible citizen submission flow with text and speech-to-written entry, consent, service category, protected location, language selection, and a tracking reference.
+- [x] Build a low-bandwidth, accessible citizen submission flow with text and speech-to-written entry, consent, service category, protected location, language selection, and a tracking reference.
+- [x] Add request classification, translation, summary, infrastructure-need extraction, confidence, and sensitive-case status as reviewer-visible processing fields.
+- [x] Build a role-aware policymaker workspace with demand hotspots, sector summary, underserved-area attention cues, and controlled access states.
+- [x] Build an aggregated planning-area map that never exposes individual-level request locations.
+- [x] Build an aggregated planning-area map that never exposes individual-level request locations.
+- [x] Build an explainable project-priority view covering demand, service gap, equity, urgency, feasibility, strategic fit, confidence, and visible rationale.
+- [x] Build an explainable project-priority view covering demand, service gap, equity, urgency, feasibility, strategic fit, confidence, and visible rationale.
+- [x] Build public-facing Digital Public Good principles, methodology, privacy, and governance safeguards page.
+- [x] Build public-facing Digital Public Good principles, methodology, privacy, and governance safeguards page.
+- [x] Apply an elegant, responsive visual system with accessible contrast, polished interaction states, and low-bandwidth-friendly layouts.
+- [x] Apply an elegant, responsive visual system with accessible contrast, polished interaction states, and low-bandwidth-friendly layouts.
+- [x] Write and run unit tests for the prioritisation logic and privacy aggregation safeguards.
+- [x] Validate desktop and mobile presentation, core user flows, and privacy-safe public insights.
+- [x] Add country profiles for BRICS deployments, including supported languages, official planning-area labels, and configuration metadata.
+- [x] Add privacy-aware data models and typed APIs for approved demographic indicators, public investment records, and country planning areas.
+- [x] Add country profiles for BRICS deployments, including supported languages, official planning-area labels, and configuration metadata.
+- [x] Add privacy-aware data models and typed APIs for approved demographic indicators, public investment records, and country planning areas.
+- [x] Build an evidence dashboard that compares approved demographic and investment indicators with thresholded aggregated citizen demand.
+- [x] Implement authenticated resident audio-file upload, server-side transcription, secure storage reference, and retention metadata for citizen voice requests.
+- [x] Enforce retention access controls so only an administrator can view a stored voice file before its retention deadline.
+- [x] Add tests for authenticated voice handling, retention controls, evidence calculations, and BRICS country configuration.
+- [x] Validate the extended dashboard and secure voice-request flow on desktop and mobile.
+- [x] Build an evidence dashboard that compares approved demographic and investment indicators with thresholded aggregated citizen demand.
+- [x] Implement authenticated resident audio-file upload, server-side transcription, secure storage reference, and retention metadata for citizen voice requests.
+- [x] Enforce retention access controls so only an administrator can view a stored voice file before its retention deadline.
+- [x] Add tests for authenticated voice handling, retention controls, evidence calculations, and BRICS country configuration.
+- [x] Validate the extended dashboard and secure voice-request flow on desktop and mobile.
+- [ ] Prepare and deliver a JanSutra PowerPoint presentation credited to Raj Vinayak Fulsundar.
